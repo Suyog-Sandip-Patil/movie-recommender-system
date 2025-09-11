@@ -32,7 +32,8 @@ narwhals==1.46.0
 numpy>=1.26.4
 packaging==24.0
 pandas==2.2.2
-pillow==10.2.0
+pillow>=11.0.0
+
 protobuf==6.31.1
 pyarrow==20.0.0
 pycparser==2.22
@@ -54,3 +55,4 @@ tzdata==2024.1
 urllib3==2.5.0
 watchdog==6.0.0
 Werkzeug==3.1.3
+
