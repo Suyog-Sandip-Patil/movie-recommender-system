@@ -1,7 +1,6 @@
 pip>=25.2
 setuptools>=70.0
 wheel
-distutils-py
 
 altair==5.5.0
 attrs==25.3.0
@@ -28,8 +27,8 @@ kiwisolver==1.4.5
 MarkupSafe==3.0.2
 matplotlib==3.8.4
 narwhals==1.46.0
-# nodejs==0.1.1   ❌ remove
-# optional-django==0.1.0  ❌ remove
+# nodejs==0.1.1   ❌ removed
+# optional-django==0.1.0  ❌ removed
 numpy>=1.26.4
 packaging==24.0
 pandas==2.2.2
